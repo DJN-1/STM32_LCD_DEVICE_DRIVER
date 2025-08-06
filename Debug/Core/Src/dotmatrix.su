@@ -1,0 +1,7 @@
+dotmatrix.c:32:6:shiftOutByte	24	static
+dotmatrix.c:44:6:sendToShiftRegister	24	static
+dotmatrix.c:52:6:init_dotmatrix	24	static
+dotmatrix.c:63:6:display_frame	24	static
+dotmatrix.c:72:6:display_animation	16	static
+dotmatrix.c:78:6:display_name_frame	16	static
+dotmatrix.c:101:6:up_down_arrow	16	static

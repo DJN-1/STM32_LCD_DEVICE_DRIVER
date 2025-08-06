@@ -1,0 +1,5 @@
+circularQueue.c:18:5:queue_empty	4	static
+circularQueue.c:25:5:queue_full	16	static
+circularQueue.c:34:6:insert_queue	16	static
+circularQueue.c:47:15:read_queue	8	static
+circularQueue.c:59:6:queue_init	4	static

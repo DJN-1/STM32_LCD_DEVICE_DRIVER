@@ -1,0 +1,3 @@
+keypad.c:10:6:keypadInit	16	static
+keypad.c:18:9:getKeypadState	48	static
+keypad.c:63:9:keypadScan	16	static
